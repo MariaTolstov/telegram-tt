@@ -42,6 +42,15 @@
 
   background-color: var(--color-background);
 
+  .has-left-folder-tabs & {
+    @media (min-width: 926px) {
+      --left-column-max-width: 33vw;
+
+      width: 25vw;
+      margin-left: 80px;
+    }
+  }
+
   @media (min-width: 926px) {
     --left-column-max-width: 40vw;
   }
